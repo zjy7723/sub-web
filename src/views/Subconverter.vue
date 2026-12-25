@@ -47,7 +47,7 @@
               </el-form-item>
 
               <el-form-item label="远程配置:">
-                <el-select v-model="form.remoteConfig" allow-create filterable placeholder="请选择" style="width: 100%">
+                <el-select v-model="form.remoteConfig" :disabled="form.nodeList" allow-create filterable placeholder="请选择" style="width: 100%">
                   <el-option-group v-for="group in options.remoteConfig" :key="group.label" :label="group.label">
                     <el-option v-for="item in group.options" :key="item.value" :label="item.label"
                       :value="item.value"></el-option>
@@ -973,7 +973,7 @@ export default {
         encodeURIComponent(sourceSub) +
         "&insert=" +
         this.form.insert;
-      if (this.form.remoteConfig !== "") {
+      if (this.form.remoteConfig !== "" && !this.form.nodeList) {
         this.customSubUrl +=
           "&config=" + encodeURIComponent(this.form.remoteConfig);
       }
