@@ -348,8 +348,8 @@ export default {
           "dlj.tf": "https://dlj.tf/short",
         },
         customBackend: {
-          "本地自建后端": "http://192.168.50.5:9500",
-          "CM提供-应急备用后端": "https://subapi.fxxk.dedyn.io",
+          "192.168.50.5": "http://192.168.50.5:9500",
+          "127.0.0.1": "http://127.0.0.1:9500",
           "肥羊提供-增强型后端": "https://url.v1.mk",
           "肥羊提供-备用后端": "https://api.v1.mk",
         },
