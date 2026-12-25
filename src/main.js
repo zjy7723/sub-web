@@ -4,12 +4,14 @@ import router from './router'
 require(`@/plugins/element-ui`)
 require(`@/plugins/clipboard`)
 require(`@/plugins/base64`)
-require(`@/plugins/particles`)
 require(`@/plugins/axios`)
 require(`@/plugins/device`)
 
-import '@/icons' // icon
-import './registerServiceWorker'
+
+import './assets/css/base.css'
+import 'element-ui/lib/theme-chalk/index.css'
+import './assets/css/light.min.css'
+import './assets/css/dark.min.css'
 
 Vue.config.productionTip = false
 
